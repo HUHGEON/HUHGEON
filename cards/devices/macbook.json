@@ -1,14 +1,14 @@
 {
   "version": 2,
   "device": "macbook",
-  "updatedAt": "2026-12-03T04:56:41.232Z",
+  "updatedAt": "2026-12-03T07:56:50.997Z",
   "totals": {
-    "totalTokens": 51425130458,
-    "inputTokens": 16519598,
-    "outputTokens": 144313007,
-    "cacheCreationTokens": 803982191,
-    "cacheReadTokens": 50460315526,
-    "totalCost": 32620.94283948501
+    "totalTokens": 51449844742,
+    "inputTokens": 16519820,
+    "outputTokens": 144460636,
+    "cacheCreationTokens": 804386646,
+    "cacheReadTokens": 50484477504,
+    "totalCost": 32632.42340768501
   },
   "daily": [
     {
@@ -4949,31 +4949,31 @@
     },
     {
       "period": "2026-12-03",
-      "totalTokens": 12642949,
-      "inputTokens": 130,
-      "outputTokens": 111366,
-      "cacheCreationTokens": 529387,
-      "cacheReadTokens": 12002066,
-      "totalCost": 11.657518385000003,
+      "totalTokens": 37357233,
+      "inputTokens": 352,
+      "outputTokens": 258995,
+      "cacheCreationTokens": 933842,
+      "cacheReadTokens": 36164044,
+      "totalCost": 23.138086585000007,
       "modelBreakdowns": [
         {
           "modelName": "claude-opus-4-8",
-          "cost": 9.464037500000002,
+          "cost": 11.037858500000004,
           "totalTokens": 0,
-          "inputTokens": 64,
-          "outputTokens": 34628,
-          "cacheCreationTokens": 329613,
-          "cacheReadTokens": 10603775,
+          "inputTokens": 86,
+          "outputTokens": 48458,
+          "cacheCreationTokens": 416334,
+          "cacheReadTokens": 11325277,
           "totalCost": 0
         },
         {
           "modelName": "claude-opus-5-5",
-          "cost": 2.1707249999999996,
+          "cost": 12.0774722,
           "totalTokens": 0,
-          "inputTokens": 48,
-          "outputTokens": 62961,
-          "cacheCreationTokens": 81733,
-          "cacheReadTokens": 1287245,
+          "inputTokens": 248,
+          "outputTokens": 196760,
+          "cacheCreationTokens": 399467,
+          "cacheReadTokens": 24727721,
           "totalCost": 0
         },
         {
