@@ -1,14 +1,14 @@
 {
   "version": 2,
   "device": "macbook",
-  "updatedAt": "2026-12-06T10:31:46.928Z",
+  "updatedAt": "2026-12-06T12:00:42.378Z",
   "totals": {
-    "totalTokens": 51464261072,
-    "inputTokens": 16519984,
-    "outputTokens": 144544346,
-    "cacheCreationTokens": 805915075,
-    "cacheReadTokens": 50497281531,
-    "totalCost": 32650.379553985007
+    "totalTokens": 51465334857,
+    "inputTokens": 16520010,
+    "outputTokens": 144553002,
+    "cacheCreationTokens": 805927717,
+    "cacheReadTokens": 50498333992,
+    "totalCost": 32650.86440618501
   },
   "daily": [
     {
@@ -5042,12 +5042,12 @@
     },
     {
       "period": "2026-12-06",
-      "totalTokens": 4832386,
-      "inputTokens": 70,
-      "outputTokens": 41407,
-      "cacheCreationTokens": 443217,
-      "cacheReadTokens": 4347692,
-      "totalCost": 6.402206,
+      "totalTokens": 5906171,
+      "inputTokens": 96,
+      "outputTokens": 50063,
+      "cacheCreationTokens": 455859,
+      "cacheReadTokens": 5400153,
+      "totalCost": 6.8870582,
       "modelBreakdowns": [
         {
           "modelName": "claude-opus-5",
@@ -5061,12 +5061,12 @@
         },
         {
           "modelName": "claude-opus-5-5",
-          "cost": 2.64197,
+          "cost": 3.1268222000000003,
           "totalTokens": 0,
-          "inputTokens": 50,
-          "outputTokens": 25150,
-          "cacheCreationTokens": 209462,
-          "cacheReadTokens": 2315370,
+          "inputTokens": 76,
+          "outputTokens": 33806,
+          "cacheCreationTokens": 222104,
+          "cacheReadTokens": 3367831,
           "totalCost": 0
         }
       ]
