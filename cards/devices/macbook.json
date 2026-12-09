@@ -1,14 +1,14 @@
 {
   "version": 2,
   "device": "macbook",
-  "updatedAt": "2026-12-09T14:22:11.340Z",
+  "updatedAt": "2026-12-09T15:03:53.852Z",
   "totals": {
-    "totalTokens": 51548312719,
-    "inputTokens": 16520720,
-    "outputTokens": 144951820,
-    "cacheCreationTokens": 808298119,
-    "cacheReadTokens": 50578541924,
-    "totalCost": 32699.063900185007
+    "totalTokens": 51568465514,
+    "inputTokens": 16520850,
+    "outputTokens": 145050793,
+    "cacheCreationTokens": 808445293,
+    "cacheReadTokens": 50598448442,
+    "totalCost": 32709.083474485007
   },
   "daily": [
     {
@@ -5135,31 +5135,31 @@
     },
     {
       "period": "2026-12-09",
-      "totalTokens": 40218680,
-      "inputTokens": 348,
-      "outputTokens": 219647,
-      "cacheCreationTokens": 1080086,
-      "cacheReadTokens": 38918599,
-      "totalCost": 21.945502499999986,
+      "totalTokens": 60371475,
+      "inputTokens": 478,
+      "outputTokens": 318620,
+      "cacheCreationTokens": 1227260,
+      "cacheReadTokens": 58825117,
+      "totalCost": 31.96507679999998,
       "modelBreakdowns": [
         {
           "modelName": "claude-opus-5-5",
-          "cost": 17.668297999999997,
+          "cost": 21.696057800000002,
           "totalTokens": 0,
-          "inputTokens": 338,
-          "outputTokens": 215323,
-          "cacheCreationTokens": 731011,
-          "cacheReadTokens": 37561990,
+          "inputTokens": 424,
+          "outputTokens": 269843,
+          "cacheCreationTokens": 810792,
+          "cacheReadTokens": 49055829,
           "totalCost": 0
         },
         {
           "modelName": "claude-opus-5",
-          "cost": 4.277204500000001,
+          "cost": 10.269019000000004,
           "totalTokens": 0,
-          "inputTokens": 10,
-          "outputTokens": 4324,
-          "cacheCreationTokens": 349075,
-          "cacheReadTokens": 1356609,
+          "inputTokens": 54,
+          "outputTokens": 48777,
+          "cacheCreationTokens": 416468,
+          "cacheReadTokens": 9769288,
           "totalCost": 0
         }
       ]
