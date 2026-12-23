@@ -4,7 +4,7 @@
 
 백엔드를 만들고, 데이터로 결과를 검증합니다.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-0969DA?style=for-the-badge&logo=githubpages&logoColor=white)](https://huhgeon.github.io/portfolio/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-0969DA?style=for-the-badge&logo=nextdotjs&logoColor=white)](https://huhgeon.github.io/portfolio/)
 [![Tech Blog](https://img.shields.io/badge/Tech_Blog-24292F?style=for-the-badge&logo=github&logoColor=white)](https://huhgeon.github.io)
 [![Email](https://img.shields.io/badge/rjs2337@naver.com-03C75A?style=for-the-badge&logo=naver&logoColor=white)](mailto:rjs2337@naver.com)
 
